@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Smth from backend{% endblock %}</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+    <nav class="top-nav">
+        {% for key, item in all_pages.items() %}
+        {% set url = "/" if key == "home" else "/" + key %}
+        <a href="{{ url }}" class="btn {% if active_page == key %}active{% endif %}">
+            {{ item.title }}
+        </a>
+    {% endfor %}
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+</body>
+</html>
