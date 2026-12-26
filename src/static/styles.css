@@ -1,0 +1,59 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 20px;
+  color: #111;
+  background-color: wheat;
+}
+
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: antiquewhite;
+  border: 1px solid #767676;
+  border-radius: 2px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: normal;
+  text-decoration: none;
+  color: #000;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+
+.btn:hover {
+  background-color: #e0e0e0;
+}
+
+.btn.active {
+  background-color: #d0d0d0;
+  border-color: #333;
+  font-weight: 600;
+}
+
+.good_morning_btn {
+  background-color: gold;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+.actions-grid {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.action-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
