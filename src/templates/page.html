@@ -11,16 +11,25 @@
         <button class="btn {% if btn.label == 'Get morning wish' %}good_morning_btn{% endif %}" onclick="callBackend('{{ btn.endpoint }}', 'res-{{ loop.index }}')">
           {{ btn.label }}
         </button>
+        <input id="input_btn" type="text" hidden>
         <p id="res-{{ loop.index }}"></p>
       </div>
     {% endfor %}
   </div>
 
-  <script>
+<script>
     async function callBackend(endpoint, resultId) {
       const response = await fetch(endpoint);
       const data = await response.json();
       document.getElementById(resultId).innerText = typeof data === "object" ? JSON.stringify(data) : data;
     }
+
+    const btn = document.querySelector(".good_morning_btn")
+    if (btn) {
+      btn.onclick = () => {
+        input_btn.hidden = false;
+      };
+    }
   </script>
+
 {% endblock %}

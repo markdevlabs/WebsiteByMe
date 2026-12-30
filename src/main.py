@@ -41,7 +41,6 @@ PAGES = {
         "buttons": [
             {"label": "Get morning wish", "endpoint": "/hello", "class": "good_morning_btn"},
         ],
-
     },
 }
 
@@ -79,7 +78,7 @@ def third_price():
 
 @app.get("/hello")
 def simple_greet():
-    return "Good morning sir!"
+    return
 
 @app.get("/{page_name}")
 def dynamic_page(request: Request, page_name: str):

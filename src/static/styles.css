@@ -57,3 +57,7 @@ body {
   align-items: center;
   gap: 10px;
 }
+
+.action-card:only-child {
+  margin: 0 auto;
+}
